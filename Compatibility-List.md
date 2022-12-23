@@ -21,3 +21,4 @@ To categorize each adapter's maximum supported PPS voltage, I have organized eac
 | Apple A2305 | https://www.apple.com/ca/shop/product/MHJA3AM/A/20w-usb-c-power-adapter | No | None | AC Adapter | Fixed PDO support only |  |
 | Tessan HR001 | https://tessan.com/ca/tessan-100w-dual-port-usb-c-pd-fast-charger | No | None | AC Adapter | Fixed PDO support only |  |
 | PINE64 PinePower | https://www.pine64.org/pinepowerdesktop/ | No | None | AC Adapter | Fixed PDO support only |  |
+| Ikea ÅSKSTORM 40W | https://www.ikea.com/ca/en/p/askstorm-40w-usb-charger-dark-gray-80461200/ | No | None | AC Adapter | Fixed PDO support only |  |
