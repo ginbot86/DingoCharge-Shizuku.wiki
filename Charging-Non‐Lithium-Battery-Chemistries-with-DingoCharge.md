@@ -8,7 +8,7 @@ Formal support for lead and nickel chemistries is planned, but currently is not 
 
 # Charging Nickel-Metal Hydride and/or Nickel-Cadmium (Ni-MH/Ni-Cd)
 
-There are two ways to charge nickel-type chemistries: fast and slow charging. Slow charging is the easier to set up, is gentler on the battery, and requires no external hardware; this is the recommended way to charge a nickel-type chemistry battery. Fast charging requires an external temperature sensor like the LM35 or TMP36 attached to the D+ pin, with thermal protections enabled.
+There are two ways to charge nickel-type chemistries: fast and slow charging. Slow charging is easier to set up, is gentler on the battery, and requires no additional external hardware; this is the recommended way to charge a nickel-type chemistry battery. Fast charging requires an external temperature sensor like the LM35 or TMP36 attached to the D+ pin, with thermal protections enabled.
 
 ## Slow Charging
 
