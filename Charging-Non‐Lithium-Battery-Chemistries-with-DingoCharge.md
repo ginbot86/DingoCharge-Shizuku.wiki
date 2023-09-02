@@ -12,7 +12,7 @@ There are two ways to charge nickel-type chemistries: fast and slow charging. Sl
 
 ## Slow Charging
 
-Set the charge current to C/10, and the charge voltage to close to (1.75V/cell x number of cells; under normal conditions, this voltage threshold should never be reached), and a termination rate of 0.99C. The default time limit of 24 hours is a bit longer than it should be, and needs to be changed to 16 hours in the ```Advanced...``` menu. 
+Set the charge current to C/10, and the charge voltage to close to (1.75V/cell x number of cells; under normal conditions, this voltage threshold should never be reached), and a termination rate of 0.99C. The default time limit of 24 hours is a bit longer than it should be, and needs to be changed to 16 hours in the ```Advanced...``` menu. When charging is complete, DingoCharge will enter a timeout fault, but this functions the same way as a normal charge termination internally.
 
 ## Fast Charging
 
