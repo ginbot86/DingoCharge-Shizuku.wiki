@@ -17,3 +17,7 @@ Set the charge current to C/10, and the charge voltage to close to (1.75V/cell x
 ## Fast Charging
 
 Set the charge current to 1C, and the charge voltage as shown above in the Slow Charging section. Enable the ```Ext Temp Sensor``` feature in the ```Advanced...``` menu (ensure the settings match the sensor you are using), with an overtemperature threshold of 45 degrees C, and overtemperature recovery disabled. Be sure to attach the temperature sensor **directly** to the battery cell(s), as this is the primary method to determine whether charging is complete (this is a crude method of the delta-T charge termination scheme, relying on a fixed threshold rather than a rate of change). When charging is complete, the cells will begin to heat up; once the 45 degree threshold is reached, DingoCharge enters an overtemperature fault state, which internally functions the same way as a normal charge termination.
+
+# Charging Sodium-Ion (Na-ion)
+
+Sodium-ion batteries, while still new and uncommon as of 2023, share a lot of similarities with Li-ion batteries in terms of charging (i.e. they require a CC-CV charging scheme). Charging voltages can vary widely, but their per-cell voltages should already be within the range that DingoCharge natively supports; a cursory search online shows voltages from 3.7 to 4 volts per cell. Be sure to check the official specifications for the cell(s) you are using.
