@@ -4,7 +4,11 @@ Formal support for lead and nickel chemistries is planned, but currently is not 
 
 # Charging Lead-Acid (PbA)
 
+## Slow/Standby Charging
 6-volt and 12-volt lead-acid batteries can be float-charged by setting the charge voltage to use 3.4 volts per "cell", and a 2S or 4S "cell count" respectively; this results in a charge voltage of 13.6 and 6.8 volts which is suitable for keeping lead-acid batteries fully charged in a standby configuration. Setting the termination rate to zero will disable the charge termination threshold and the default 24-hour timeout feature, turning DingoCharge into a float charger. Set the charge current to C/3 or less (with 1C corresponding to the amp-hour capacity of the battery), as long as it is within range of the adapter you are using to charge the battery; there is generally no harm in charging at a lower current.
+
+## Fast/Cyclic/2- or 3-Stage Charging
+Fast-charging lead-acid batteries in the traditional 3-stage manner (see [this article](https://www.power-sonic.com/blog/how-to-charge-a-lead-acid-battery/) from PowerSonic, under the "Lead Acid Battery Cycle Charging" section) can be approximated in two separate charge sessions. The bulk/constant-current and absorption/constant-voltage stages can be configured by using 3.65 (or 3.7) volts per "cell"; a 2S or 4S "cell count" for a 6-volt and 12-volt battery, respectively; and a termination rate of 0.01C. The charge current should be configured as described in the previous Slow/Standby Charging subsection, but more care should be taken to match the configured charge current and the (maximum) output of the USB-C PD adapter. The final float charge stage is ultimately optional, but if you want to float-charge the battery afterwards, you can configure DingoCharge for float charging as previously described (note that it may reject the configuration if you immediately set the charge profile, as it may take a bit of time before the battery's voltage naturally relaxes down to the point where a float charge can be applied).
 
 # Charging Nickel-Metal Hydride and/or Nickel-Cadmium (Ni-MH/Ni-Cd)
 
